@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Job Portal</title>
+  <link rel="stylesheet" href="career.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Job Portal</h1>
+
+    <!-- Job Form -->
+    <form id="jobForm">
+      <input type="text" id="title" placeholder="Job Title" required />
+      <textarea id="description" placeholder="Job Description" required></textarea>
+      <input type="text" id="location" placeholder="Location" required />
+      <button type="submit">Add Job</button>
+    </form>
+
+    <h2>Available Jobs</h2>
+    <div id="jobsList" class="jobs"></div>
+  </div>
+
+  <script src="career.js"></script>
+</body>
+</html>
+
+
+
